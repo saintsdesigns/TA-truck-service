@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TA Truck Service | Concordia Heavy Truck & Trailer Repair</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        function switchPage(pageId) {
+            document.querySelectorAll('.page-content').forEach(page => page.classList.add('hidden'));
+            document.getElementById(pageId).classList.remove('hidden');
+            
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('text-[#EF4444]', 'border-[#EF4444]');
+                link.classList.add('text-[#9CA3AF]', 'border-transparent');
+            });
+            event.currentTarget.classList.add('text-[#EF4444]', 'border-[#EF4444]');
+            event.currentTarget.classList.remove('text-[#9CA3AF]', 'border-transparent');
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</head>
+<body class="bg-[#0B0F17] text-[#FFFFFF] font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- 24/7 Service Banner - Industrial Red Accent from Logo -->
+    <div class="bg-[#EF4444] text-[#FFFFFF] text-center py-2.5 px-4 font-black text-sm uppercase tracking-wide sticky top-0 z-50 border-b border-black">
+        ⚠️ OPEN 24 HOURS • EXPRESS SERVICE BAY DIRECT: (660) 460-7412
+    </div>
+
+    <!-- Shop Header / Logo Area matching Screenshot 2026-06-26 014823.png -->
+    <header class="bg-gradient-to-r from-black via-zinc-900 to-black border-b-4 border-[#EF4444] px-4 py-6">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-center sm:text-left">
+                <div class="text-3xl font-black tracking-tighter text-[#FFFFFF] italic flex items-center justify-center sm:justify-start gap-1">
+                    <span class="text-zinc-400">TA</span> TRUCK SERVICE
+                </div>
+                <div class="text-xs font-bold tracking-widest text-zinc-400 uppercase mt-1">
+                    MORE: BAYS. EXPERTISE. SOLUTIONS.
+                </div>
+            </div>
+            <!-- High Contrast Action Button -->
+            <a href="tel:6604607412" class="bg-transparent hover:bg-[#FFFFFF] hover:text-black text-[#FFFFFF] font-black px-6 py-2.5 rounded border-2 border-[#FFFFFF] uppercase text-sm tracking-wider transition-all">
+                Call Emergency Dispatch
+            </a>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="bg-black border-b border-zinc-800 sticky top-10 z-40 px-2">
+        <div class="max-w-4xl mx-auto flex justify-center sm:justify-start gap-2 text-xs font-black uppercase tracking-wider py-2">
+            <button onclick="switchPage('home')" class="nav-link text-[#EF4444] border-b-2 border-[#EF4444] px-4 py-2 transition-all">Home</button>
+            <button onclick="switchPage('services')" class="nav-link text-[#9CA3AF] border-b-2 border-transparent px-4 py-2 transition-all">Our Services</button>
+            <button onclick="switchPage('about')" class="nav-link text-[#9CA3AF] border-b-2 border-transparent px-4 py-2 transition-all">About Our Shop</button>
+        </div>
+    </nav>
+
+    <!-- Main Content Grid -->
+    <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-8">
+
+        <!-- ================= PAGE 1: HOME ================= -->
+        <div id="home" class="page-content space-y-10">
+            <!-- Rugged Utility Hero Box -->
+            <div class="bg-zinc-950 rounded border border-zinc-800 p-6 sm:p-8 text-center sm:text-left">
+                <span class="bg-zinc-900 text-zinc-300 font-black text-2xs uppercase tracking-widest px-2.5 py-1 rounded border border-zinc-800">
+                    Concordia, MO — I-70 Exit 58
+                </span>
+                <h1 class="text-2xl sm:text-3xl font-black text-[#FFFFFF] uppercase tracking-tight mt-4 mb-3">
+                    HEAVY TRUCK REPAIR & MAINTENANCE.<br>
+                    <span class="text-[#EF4444]">MINIMIZING DOWNTIME EVERY DAY.</span>
+                </h1>
+                <p class="text-zinc-400 text-sm leading-relaxed max-w-2xl mb-6">
+                    Located directly inside the TA Travel Center off NW 4th St. From complex roadside roadside dispatch to rapid commercial tire configurations, our local crew gets your rig back on line efficiently.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="tel:6604607412" class="bg-[#EF4444] hover:bg-red-700 text-[#FFFFFF] font-black py-3.5 px-8 rounded text-center uppercase tracking-wider text-sm border-b-4 border-red-900 active:border-b-0 transition-all">
+                        ⚡ Contact Repair Dispatch
+                    </a>
+                    <a href="#quote-section" class="bg-zinc-900 hover:bg-zinc-850 text-[#FFFFFF] font-bold py-3.5 px-8 rounded text-center border border-zinc-700 text-sm tracking-wide transition-all">
+                        Request a Service Quote
+                    </a>
+                </div>
+            </div>
+
+            <!-- ================= GOOGLE PROFILE IMAGE GALLERY ================= -->
+            <div class="space-y-4">
+                <div class="border-b-2 border-zinc-800 pb-2">
+                    <h2 class="text-sm font-black text-[#FFFFFF] uppercase tracking-widest">Verified Facility Photo Log</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <!-- Image 1: Main Shop Bay Layout (Screenshot 2026-06-26 014907.jpg) -->
+                    <div class="bg-zinc-950 border border-zinc-800 rounded overflow-hidden">
+                        <img src="Screenshot 2026-06-26 014907.jpg" alt="TA Truck Service Diagnostic Bays" class="w-full h-52 object-cover">
+                        <div class="p-3 text-2xs font-bold text-zinc-400 uppercase tracking-wider bg-black border-t border-zinc-900">
+                            📍 Professional Fleet Care Bays
+                        </div>
+                    </div>
+                    <!-- Image 2: Roadside Service Unit (Screenshot 2026-06-26 014844.jpg) -->
+                    <div class="bg-zinc-950 border border-zinc-800 rounded overflow-hidden">
+                        <img src="Screenshot 2026-06-26 014844.jpg" alt="Roadside Maintenance Truck" class="w-full h-52 object-cover">
+                        <div class="p-3 text-2xs font-bold text-zinc-400 uppercase tracking-wider bg-black border-t border-zinc-900">
+                            ⚙️ Emergency Road Squad Units
+                        </div>
+                    </div>
+                    <!-- Image 3: Tire Servicing (Screenshot 2026-06-26 014834.jpg) -->
+                    <div class="bg-zinc-950 border border-zinc-800 rounded overflow-hidden">
+                        <img src="Screenshot 2026-06-26 014834.jpg" alt="Commercial Fleet Hardware Installation" class="w-full h-52 object-cover">
+                        <div class="p-3 text-2xs font-bold text-zinc-400 uppercase tracking-wider bg-black border-t border-zinc-900">
+                            🛑 Expert Mid-Route Tire Swaps
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Authentic Google Reviews Block -->
+            <div class="space-y-4">
+                <div class="flex items-center justify-between border-b-2 border-zinc-800 pb-2">
+                    <h2 class="text-sm font-black text-[#FFFFFF] uppercase tracking-widest">Driver Check-Ins (4.0/5.0)</h2>
+                    <span class="text-[#EF4444] font-bold text-xs uppercase tracking-wider">167 Reviews</span>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Caleb's Real Review -->
+                    <div class="bg-zinc-950 p-5 rounded border border-zinc-800 space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-xs text-[#FFFFFF]">Caleb Vandervelde</span>
+                            <span class="text-[#EF4444] text-xs">★★★★★</span>
+                        </div>
+                        <p class="text-xs text-zinc-400 leading-relaxed italic">
+                            "Just stopped by quick to get a service air line fixed and they swapped the fittings to my new hose for free no charge in 5 minutes. Very friendly and appreciated"
+                        </p>
+                    </div>
+                    
+                    <!-- Noah's Real Review -->
+                    <div class="bg-zinc-950 p-5 rounded border border-zinc-800 space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-xs text-[#FFFFFF]">Noah Stenhouse</span>
+                            <span class="text-[#EF4444] text-xs">★★★★★</span>
+                        </div>
+                        <p class="text-xs text-zinc-400 leading-relaxed italic">
+                            "Wow, I can't say this enough — what a great crew! Sherri, Nick, and Tyler were all exceptional. I only needed a headlight replaced, but they made the experience quick, friendly, and welcoming."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= PAGE 2: SERVICES ================= -->
+        <div id="services" class="page-content hidden space-y-6">
+            <h2 class="text-xl font-black text-[#FFFFFF] uppercase tracking-wider border-b-2 border-zinc-800 pb-2">
+                Our Services & Bay Capabilities
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="bg-zinc-950 p-5 rounded border border-zinc-800">
+                    <h3 class="font-black text-[#EF4444] uppercase text-sm mb-1">Tire Replacement & Repair</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed">Full range of commercial truck tires ready for swap out, tracking alignment, and pressure maintenance checks.</p>
+                </div>
+                <div class="bg-zinc-950 p-5 rounded border border-zinc-800">
+                    <h3 class="font-black text-[#EF4444] uppercase text-sm mb-1">Trailer & Line Servicing</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed">Fast turnarounds on air systems, electrical connections, service lines, and structural trailer fixes to avoid downtime.</p>
+                </div>
+                <div class="bg-zinc-950 p-5 rounded border border-zinc-800">
+                    <h3 class="font-black text-[#EF4444] uppercase text-sm mb-1">Express PM & Oil Changes</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed">Complete preventative maintenance, premium oil filter swaps, and fluid checks executed efficiently by our bay techs.</p>
+                </div>
+                <div class="bg-zinc-950 p-5 rounded border border-zinc-800">
+                    <h3 class="font-black text-zinc-200 uppercase text-sm mb-1">Electrical & Lighting Swaps</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed">Headlight updates, marker system wiring adjustments, and component replacements to keep you DOT compliant.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= PAGE 3: ABOUT US ================= -->
+        <div id="about" class="page-content hidden space-y-4">
+            <h2 class="text-xl font-black text-[#FFFFFF] uppercase tracking-wider border-b-2 border-zinc-800 pb-2">
+                About TA Truck Service Concordia
+            </h2>
+            <div class="bg-zinc-950 p-6 rounded border border-zinc-800 space-y-4 text-xs text-zinc-400 leading-relaxed">
+                <p>
+                    Conveniently operating 24 hours a day inside the **TA Travel Center at 102 NW 4th St**, our facility represents a critical support node along the busy I-70 corridor through Missouri. 
+                </p>
+                <p>
+                    Backed by a skilled local crew including dedicated technicians and managers like Sherri, Nick, and Tyler, we prioritize minimizing your wait times while maximizing mechanical accuracy. From simple minor components to major preventative maintenance structures, your route security is our bottom line.
+                </p>
+            </div>
+        </div>
+
+        <!-- ================= GET A QUOTE FROM US SECTION ================= -->
+        <section id="quote-section" class="mt-12 bg-zinc-950 p-6 rounded border border-zinc-800">
+            <div class="mb-6 border-b border-zinc-800 pb-4">
+                <h2 class="text-xl font-black text-[#FFFFFF] uppercase tracking-tight">Get a Quote From Us</h2>
+                <p class="text-xs text-zinc-400 mt-1">Need shop rates, parts availability, or bay pricing scheduling? Fill out this form and our service coordinators will respond shortly.</p>
+            </div>
+
+            <form onsubmit="event.preventDefault(); alert('Quote Request Received.');" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-2xs uppercase tracking-wider font-bold text-zinc-400 mb-1">Fleet or Driver Name</label>
+                        <input type="text" placeholder="e.g., Caleb V." class="w-full bg-black border border-zinc-800 focus:border-[#EF4444] rounded p-3 text-xs text-[#FFFFFF] outline-none transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-2xs uppercase tracking-wider font-bold text-zinc-400 mb-1">Phone Number</label>
+                        <input type="tel" placeholder="(660) 000-0000" class="w-full bg-black border border-zinc-800 focus:border-[#EF4444] rounded p-3 text-xs text-[#FFFFFF] outline-none transition-all">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-2xs uppercase tracking-wider font-bold text-zinc-400 mb-1">Required Service Category</label>
+                    <select class="w-full bg-black border border-zinc-800 focus:border-[#EF4444] rounded p-3 text-xs text-zinc-400 outline-none transition-all">
+                        <option>Tire Replacement & Balance</option>
+                        <option>Trailer Maintenance / Air Lines</option>
+                        <option>Express Oil Change & PM</option>
+                        <option>Electrical / Headlights Swaps</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-2xs uppercase tracking-wider font-bold text-zinc-400 mb-1">Describe Parts or Repair Request</label>
+                    <textarea rows="3" placeholder="Specify if you require explicit brands, dimensions, or details regarding your breakdown..." class="w-full bg-black border border-zinc-800 focus:border-[#EF4444] rounded p-3 text-xs text-[#FFFFFF] outline-none transition-all resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-[#EF4444] hover:bg-red-700 text-[#FFFFFF] font-black py-3 px-6 rounded uppercase tracking-wider text-xs border-b-4 border-red-900 active:border-b-0 transition-all">
+                    Submit Quote Request
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="bg-black border-t border-zinc-900 py-6 text-center text-2xs text-zinc-500 tracking-widest uppercase mt-auto">
+        &copy; 2026 TA Truck Service — Concordia, MO. Concept Designed by Saints Web Design.
+    </footer>
+
+</body>
+</html>
